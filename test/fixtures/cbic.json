@@ -1,0 +1,63 @@
+{
+ "bank": "cbic",
+ "rate_date": "2026-11-20",
+ "age_days": 5,
+ "stale": false,
+ "cadence": "fortnightly",
+ "rates": [
+  {
+   "base": "CHF",
+   "quote": "INR",
+   "type": "export",
+   "value": 108.3
+  },
+  {
+   "base": "CHF",
+   "quote": "INR",
+   "type": "import",
+   "value": 113
+  },
+  {
+   "base": "GBP",
+   "quote": "INR",
+   "type": "export",
+   "value": 120.65
+  },
+  {
+   "base": "GBP",
+   "quote": "INR",
+   "type": "import",
+   "value": 124.65
+  },
+  {
+   "base": "JPY",
+   "quote": "INR",
+   "type": "export",
+   "value": 0.5745
+  },
+  {
+   "base": "JPY",
+   "quote": "INR",
+   "type": "import",
+   "value": 0.593
+  },
+  {
+   "base": "USD",
+   "quote": "INR",
+   "type": "export",
+   "value": 92.4
+  },
+  {
+   "base": "USD",
+   "quote": "INR",
+   "type": "import",
+   "value": 94.1
+  }
+ ],
+ "attribution": {
+  "source": "Official rates published by CBIC, served by AllRatesToday",
+  "url": "https://allratestoday.com/tax-authority-rates-api/cbic/",
+  "terms": "Free to use; public pages that show the rates need a visible link to allratestoday.com"
+ },
+ "free_key": "Real-time market rates and their history, cross-computed pairs, cross-bank comparison and publication calendars need a free API key (no card): https://allratestoday.com/register. Dated central-bank tables and history are on paid plans: https://allratestoday.com/pricing. Agents: POST https://allratestoday.com/api/agent/keys issues an instant 100-call trial key (no account)."
+}

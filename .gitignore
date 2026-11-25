@@ -1,0 +1,4 @@
+test/.schema/
+node_modules/
+*.xml
+!test/fixtures/*.xml

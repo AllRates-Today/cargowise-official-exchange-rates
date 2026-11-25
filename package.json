@@ -1,0 +1,11 @@
+{
+  "name": "cargowise-official-exchange-rates",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Load official customs, central bank and tax authority exchange rates into CargoWise One as Native XML (CurrencyExchangeRate) or CSV.",
+  "type": "module",
+  "bin": { "cargowise-rates": "./cargowise-rates.mjs" },
+  "engines": { "node": ">=18" },
+  "scripts": { "test": "node --test test/lib.test.mjs" },
+  "license": "MIT"
+}

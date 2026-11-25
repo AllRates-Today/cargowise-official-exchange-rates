@@ -1,0 +1,39 @@
+{
+ "bank": "zollde",
+ "rate_date": "2026-11-01",
+ "age_days": 24,
+ "stale": false,
+ "cadence": "monthly",
+ "rates": [
+  {
+   "base": "EUR",
+   "quote": "CHF",
+   "type": "monthly",
+   "value": 0.9256
+  },
+  {
+   "base": "EUR",
+   "quote": "GBP",
+   "type": "monthly",
+   "value": 0.83825
+  },
+  {
+   "base": "EUR",
+   "quote": "JPY",
+   "type": "monthly",
+   "value": 177.36
+  },
+  {
+   "base": "EUR",
+   "quote": "USD",
+   "type": "monthly",
+   "value": 1.1234
+  }
+ ],
+ "attribution": {
+  "source": "Official rates published by ZOLLDE, served by AllRatesToday",
+  "url": "https://allratestoday.com/tax-authority-rates-api/zollde/",
+  "terms": "Free to use; public pages that show the rates need a visible link to allratestoday.com"
+ },
+ "free_key": "Real-time market rates and their history, cross-computed pairs, cross-bank comparison and publication calendars need a free API key (no card): https://allratestoday.com/register. Dated central-bank tables and history are on paid plans: https://allratestoday.com/pricing. Agents: POST https://allratestoday.com/api/agent/keys issues an instant 100-call trial key (no account)."
+}
