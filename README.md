@@ -1,6 +1,6 @@
 # CargoWise official & customs exchange rates
 
-Load **official exchange rates** into **CargoWise One**: customs valuation rates for 66 clearance countries, central bank reference rates from 135 central banks, and tax and customs authority tables. Rates come from the [AllRatesToday API](https://allratestoday.com/customs-exchange-rate-api/) and are written as CargoWise **Native XML** (`CurrencyExchangeRate`) or CSV, under the exchange rate type you choose.
+Load **official exchange rates** into **CargoWise One**: customs valuation rates for 66 clearance countries, central bank reference rates from 138 central banks, and tax and customs authority tables. Rates come from the [AllRatesToday API](https://allratestoday.com/customs-exchange-rate-api/) and are written as CargoWise **Native XML** (`CurrencyExchangeRate`) or CSV, under the exchange rate type you choose.
 
 Use it for:
 
