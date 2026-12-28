@@ -12,7 +12,7 @@ export const NATIVE_NS = 'http://www.cargowise.com/Schemas/Native/2011/11';
 // Two-sided tables (CBIC, Thai Customs, Korea Customs, Iceland, URA) carry import
 // and export rows for the same currency. One CargoWise rate type takes one side:
 // opt.side picks it; otherwise the API's own preference applies (import first).
-const TYPE_PREF = ['reference', 'mid', 'import', 'buy', 'sell', 'export'];
+const TYPE_PREF = ['reference', 'mid', 'indicative', 'import', 'buy', 'sell', 'export'];
 const rank = (t) => { const i = TYPE_PREF.indexOf(t); return i < 0 ? 99 : i; };
 
 /**
