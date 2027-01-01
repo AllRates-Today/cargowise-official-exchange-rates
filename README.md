@@ -126,3 +126,5 @@ If your CargoWise setup takes rates another way, [tell us your clearance countri
 ## 📜 License
 
 MIT
+
+<sub>AllRatesToday is a trading name of ALLRATESTODAY LIMITED, registered in England and Wales, company number 17660007.</sub>
